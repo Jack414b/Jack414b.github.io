@@ -2,10 +2,10 @@
 layout: page
 title: projects
 permalink: /projects/
-description: Selected work in AI agents, embodied systems, and machine learning.
+description: A growing collection of your cool projects.
 nav: true
 nav_order: 3
-display_categories: [ai, systems]
+display_categories: [work, fun]
 horizontal: false
 ---
 

@@ -7,11 +7,11 @@ subtitle: MSc Student in Signal Processing and Machine Learning @ NTU
 
 profile:
   align: right
-  image: jiale-profile.svg
+  image: prof_pic_2.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
 
-selected_papers: false # enable after adding publications to _bibliography/papers.bib
+selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 
 announcements:

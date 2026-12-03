@@ -4,7 +4,7 @@ title: NEMU Computer System
 description: An i386 emulator and operating-system stack implemented from the ground up.
 img: assets/img/nemu.svg
 importance: 3
-category: systems
+category: fun
 related_publications: false
 ---
 

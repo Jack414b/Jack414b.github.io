@@ -4,7 +4,7 @@ title: SilentHome
 description: A vision-driven multimodal AI agent for accessible smart-home interaction.
 img: assets/img/silenthome.svg
 importance: 1
-category: ai
+category: work
 related_publications: false
 ---
 

@@ -4,7 +4,7 @@ title: Neural 3D Display System
 description: NeRF-inspired rendering and lightweight deployment for a compact digital-sandbox display.
 img: assets/img/neural-3d-display.svg
 importance: 2
-category: ai
+category: work
 related_publications: false
 ---
 
