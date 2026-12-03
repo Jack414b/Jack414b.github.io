@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#101418" />
+  <rect x="210" y="105" width="780" height="420" rx="24" fill="#1d2630" stroke="#65d46e" stroke-width="8" />
+  <g font-family="monospace" font-size="52" fill="#65d46e">
+    <text x="275" y="205">$ ./nemu</text>
+    <text x="275" y="285">i386 emulator ready</text>
+    <text x="275" y="365">kernel: multitasking</text>
+    <text x="275" y="445">status: running</text>
+  </g>
+  <text x="600" y="620" text-anchor="middle" font-family="Arial" font-size="58" fill="#fff">NEMU · Computer Systems</text>
+</svg>
