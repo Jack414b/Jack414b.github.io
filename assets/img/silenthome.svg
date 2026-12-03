@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#07192f" />
+  <path d="M300 380 600 140l300 240v190H300z" fill="#0f6cbd" />
+  <circle cx="600" cy="368" r="105" fill="#55c2ff" opacity=".9" />
+  <path d="M545 370c35-50 75-50 110 0-35 50-75 50-110 0Z" fill="#fff" />
+  <circle cx="600" cy="370" r="18" fill="#07192f" />
+  <text x="600" y="620" text-anchor="middle" font-family="Arial" font-size="58" fill="#fff">SilentHome · Multimodal AI + IoT</text>
+</svg>

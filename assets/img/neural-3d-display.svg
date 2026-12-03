@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#260d55" />
+      <stop offset="1" stop-color="#0f84aa" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#n)" />
+  <g fill="none" stroke="#75e6ff" stroke-width="5" opacity=".8">
+    <ellipse cx="600" cy="325" rx="270" ry="120" />
+    <ellipse cx="600" cy="325" rx="120" ry="270" />
+    <path d="M330 325h540M600 55v540" />
+  </g>
+  <circle cx="600" cy="325" r="70" fill="#fff" opacity=".9" />
+  <text x="600" y="625" text-anchor="middle" font-family="Arial" font-size="58" fill="#fff">Neural 3D Display · NeRF</text>
+</svg>

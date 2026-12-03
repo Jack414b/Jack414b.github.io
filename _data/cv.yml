@@ -1,0 +1,80 @@
+cv:
+  name: Jiale Liu (刘佳乐)
+  label: MSc Student in Signal Processing and Machine Learning
+  email: jiale010@e.ntu.edu.sg
+  location: Singapore
+  image: ""
+  summary: MSc student at NTU working on embodied intelligence, multimodal learning, and AI agents.
+  social_networks:
+    - network: GitHub
+      username: Jack414b
+  sections:
+    Education:
+      - institution: Nanyang Technological University
+        location: Singapore
+        url: https://www.ntu.edu.sg/
+        area: Signal Processing and Machine Learning
+        studyType: Master of Science
+        start_date: 2026
+        end_date: 2028
+        highlights:
+          - School of Electrical and Electronic Engineering
+      - institution: Nanjing University
+        location: Nanjing, China
+        url: https://www.nju.edu.cn/en
+        area: Electronic Information Science and Technology
+        studyType: Bachelor of Science
+        start_date: 2022
+        end_date: 2026
+    Experience:
+      - company: Momenta
+        position: Research Intern
+        location: China
+        start_date: 2025-12
+        end_date: 2026-03
+        summary: Worked on model data pipelines, multimodal perception, and agent-based model iteration.
+      - company: iFLYTEK Research
+        position: Research Intern
+        location: China
+        start_date: 2025-09
+        end_date: 2025-11
+        summary: Contributed to speech foundation-model evaluation and data-pipeline development.
+    Projects:
+      - name: SilentHome
+        summary: Built a vision-driven multimodal AI agent for accessible smart-home interaction.
+        highlights:
+          - Integrated ESP32-S3 video capture, Home Assistant, and an MCP-based multi-tool agent architecture.
+          - Supported device control, monitoring, reminders, web retrieval, email, and calendar workflows.
+      - name: Neural 3D Display System
+        summary: Developed a NeRF-inspired visible-light 3D display system in a nationally funded undergraduate innovation project.
+        highlights:
+          - Improved the neural rendering architecture, curated training data, and deployed a lightweight model to an embedded platform.
+          - Received an Excellent Completion rating; the project produced two patents and one software copyright.
+      - name: NEMU Computer System
+        summary: Built an i386 emulator and operating-system stack from the ground up.
+        highlights:
+          - Implemented debugging, instruction execution, system calls, file systems, virtual memory, and preemptive multitasking.
+    Skills:
+      - name: Machine Learning
+        level: Research and development
+        icon: fa-solid fa-hashtag
+        keywords: PyTorch, multimodal learning, VLM, LLM, VLA, AI agents
+      - name: Systems and IoT
+        level: Project experience
+        icon: fa-solid fa-hashtag
+        keywords: C/C++, ESP32, Home Assistant, MCP, embedded systems
+    Awards:
+      - title: Second Prize, Embedded Chip and System Design Competition
+      - title: Honorable Mention, Mathematical Contest in Modeling
+    Interests:
+      - name: Embodied Intelligence
+        icon: fa-solid fa-tag
+        keywords: VLA, multimodal perception, physical-world agents
+      - name: VLM/LLM Agents
+        icon: fa-solid fa-tag
+        keywords: tool use, MCP, reliable agent workflows
+    Languages:
+      - name: Chinese
+        summary: Native
+      - name: English
+        summary: Professional working proficiency
