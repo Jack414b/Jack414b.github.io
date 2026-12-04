@@ -1,6 +1,6 @@
 cv:
   name: Jiale Liu (刘佳乐)
-  label: MSc Student in Signal Processing and Machine Learning
+  label: MSc Student at NTU
   email: jiale010@e.ntu.edu.sg
   location: Singapore
   image: ""
@@ -13,7 +13,7 @@ cv:
       - institution: Nanyang Technological University
         location: Singapore
         url: https://www.ntu.edu.sg/
-        area: Signal Processing and Machine Learning
+        area: Electrical and Electronic Engineering
         studyType: Master of Science
         start_date: 2026
         end_date: 2028

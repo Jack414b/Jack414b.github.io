@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Started my MSc in Signal Processing and Machine Learning at Nanyang Technological University. :tada:
+Started my MSc studies at Nanyang Technological University. :tada:
